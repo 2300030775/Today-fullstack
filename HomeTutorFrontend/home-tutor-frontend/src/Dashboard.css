@@ -1,0 +1,95 @@
+.dash-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* ADD SUBJECT BUTTON */
+.add-btn {
+  margin: 20px auto;
+  background: #106EBE;
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.add-btn:hover {
+  background: #0d5aa0;
+}
+
+/* SUBJECT BOX GRID */
+.subject-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  padding: 0 30px;
+}
+
+/* TEACHER + STUDENT SUBJECT CARDS */
+.subject-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+  border-left: 5px solid #106EBE;
+  text-align: left;
+}
+.subject-card h4 {
+  margin: 0;
+  color: #106EBE;
+  font-size: 20px;
+}
+
+/* STUDENT VIEW CARD */
+.student-card {
+  border-left: 5px solid #0FFCBE;
+}
+
+/* POPUP */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.popup-box {
+  width: 340px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+  border-top: 6px solid #106EBE;
+}
+.popup-box input {
+  width: 90%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.popup-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.save-btn {
+  background: #0FFCBE;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+}
+.cancel-btn {
+  background: #106EBE;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+}

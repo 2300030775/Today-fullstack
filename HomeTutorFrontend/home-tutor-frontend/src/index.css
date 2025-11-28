@@ -1,0 +1,40 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full teal background */
+body {
+  background: #008080;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+/* Remove vite default styles */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+}
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #106EBE;   /* full blue background everywhere */
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+/* root full width */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+

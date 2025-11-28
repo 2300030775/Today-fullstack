@@ -1,0 +1,29 @@
+:root {
+  --blue-dark: #0A2A43;
+  --blue-primary: #0D6EFD;
+  --blue-soft: #3daefc;
+  --blue-light: #d9edff;
+  --blue-gradient: linear-gradient(135deg, #0D6EFD, #3daefc);
+  --white: #ffffff;
+  --gray-light: #f3f6f9;
+
+  --radius: 12px;
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  --transition: 0.3s ease;
+}
+/* Make every page full width + full height */
+.page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--gray-light);
+  font-family: 'Inter', sans-serif;
+  color: var(--blue-dark);
+}

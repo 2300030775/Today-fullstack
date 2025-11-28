@@ -1,0 +1,42 @@
+/* BUTTON */
+.btn {
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  background: var(--blue-gradient);
+  color: var(--white);
+  font-size: 16px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* INPUT */
+.input {
+  width: 100%;
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 2px solid var(--blue-soft);
+  background: var(--white);
+  margin-bottom: 15px;
+  font-size: 15px;
+  transition: var(--transition);
+}
+
+.input:focus {
+  border-color: var(--blue-primary);
+  outline: none;
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.3);
+}
+
+/* CARD */
+.card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}

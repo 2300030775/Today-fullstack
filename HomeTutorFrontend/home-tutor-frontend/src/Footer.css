@@ -1,0 +1,89 @@
+.footer-wrapper {
+  width: 100%;
+  background: #0c2450; /* dark blue like CodeChef */
+  color: white;
+  padding: 55px 50px 25px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+/* Column Styles */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+}
+
+.footer-column h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.footer-column a {
+  color: #c8d4f0;
+  text-decoration: none;
+  margin: 6px 0;
+  font-size: 14px;
+}
+.footer-column a:hover {
+  color: white;
+}
+
+/* Left Brand Section */
+.footer-brand {
+  max-width: 260px;
+}
+
+.footer-logo {
+  font-size: 30px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.footer-email,
+.footer-phone {
+  margin-top: 12px;
+  color: #c8d4f0;
+  font-size: 14px;
+}
+
+.footer-follow-title {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Social Icons */
+.footer-icons i {
+  font-size: 20px;
+  margin-right: 12px;
+  cursor: pointer;
+  color: #d7e0f3;
+}
+
+.footer-icons i:hover {
+  color: white;
+}
+
+/* Footer bottom text */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #1c335c;
+  color: #b5c2df;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-content {
+    flex-direction: column;
+  }
+}
